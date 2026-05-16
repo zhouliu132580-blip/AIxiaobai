@@ -1,0 +1,8 @@
+{
+  "name": "AI小白入门：能力成长地图",
+  "description": "一份专为AI初学者设计的成长指南，强调提升协作能力而非盲目追求工具。采用现代科技感视觉风格，提供沉浸式学习体验。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
